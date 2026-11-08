@@ -1,5 +1,12 @@
 # Registro de Sesiones
 
+## Sesión 007 — 2026-11-08 (Claude Code / Sonnet 5.5) — B6 de workspace-check-fix-plan-2026-11-07: registrar el commit sin entrada (finding #18)
+
+- **Qué se hizo:** solo documentación. El commit `1313a52` (2026-09-16, Antigravity, `docs/session-log.md`, 1 línea) sustituyó en la sesión 006 una URL `file:///Users/...` absoluta por texto plano. No cambia código ni comportamiento. No había entrada que lo recogiera y el último registro (2026-07-11) quedaba por detrás del último commit.
+- **Sin tocar:** `a79cca0` (2026-07-27) ya es la entrada de la sesión 006, aunque esta lleve fecha 2026-07-11.
+
+---
+
 ## Sesión 006 — 2026-07-11 (Claude Code) — Remediación docs-audit (Bloque 8 workspace-wide)
 
 - **Qué se hizo**: Recortar duplicación en `proceso-desarrollo.md` enlazando a `session-log.md` según el plan workspace-wide `docs/_archive/plans/docs-audit-remediation-2026-07-11-plan.md`.
