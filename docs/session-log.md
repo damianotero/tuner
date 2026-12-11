@@ -1,5 +1,15 @@
 # Registro de Sesiones
 
+## Sesión 008 — 2026-12-11 (Claude Code / Sonnet 5.5) — AGENTS.md al día (prompt-audit)
+
+**Objetivo.** Poner al día el `AGENTS.md` con los hallazgos del prompt-audit (B1b de `workspace-slimming-plan`).
+
+**Hecho.** Se quita la instrucción de releer el archivo al arrancar (`24d7e09`).
+
+**Abierto.** Nada de este cambio.
+
+---
+
 ## Sesión 007 — 2026-11-08 (Claude Code / Sonnet 5.5) — B6 de workspace-check-fix-plan-2026-11-07: registrar el commit sin entrada (finding #18)
 
 - **Qué se hizo:** solo documentación. El commit `1313a52` (2026-09-16, Antigravity, `docs/session-log.md`, 1 línea) sustituyó en la sesión 006 una URL `file:///Users/...` absoluta por texto plano. No cambia código ni comportamiento. No había entrada que lo recogiera y el último registro (2026-07-11) quedaba por detrás del último commit.
