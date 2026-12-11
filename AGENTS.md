@@ -1,9 +1,5 @@
 # Neural Tuner — Contexto del Proyecto
 
-Leer este archivo al inicio de cada sesión antes de hacer nada.
-
----
-
 ## Qué es este proyecto
 
 Afinador cromático de guitarra con estética cyberpunk, construido en Flutter. Distribuido como APK directo — sin publicación en Play Store por ahora.
